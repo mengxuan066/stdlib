@@ -10,7 +10,7 @@
                 "UNICODE",
                 "_UNICODE"
             ],
-            "compilerPath": "E:/mingw64/bin/g++.exe",
+            "compilerPath": "/usr/bin/clang",
             "cStandard": "c23",
             "cppStandard": "gnu++14",
             "intelliSenseMode": "windows-gcc-x64"
